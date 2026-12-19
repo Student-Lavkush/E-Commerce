@@ -3,6 +3,7 @@ import express from "express";
 import dotenv from "dotenv";
 import connectDB from "./config/db.js";
 import userRoutes from "./routes/userRoutes.js";
+import productRoutes from "./routes/productRoutes.js";
 
 dotenv.config();
 
@@ -15,6 +16,7 @@ app.get("/", (req, res) => {
     res.send("E-commerce Backend is Running!");
 });
 app.use("/api/users", userRoutes);
+app.use("/api/products", productRoutes);
 
 // Start server after MongoDB connects
 const PORT = process.env.PORT || 5001;
