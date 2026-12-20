@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-
+//user schema
 const userSchema = new mongoose.Schema(
   {
     name: { type: String, required: true, trim: true },
@@ -9,5 +9,6 @@ const userSchema = new mongoose.Schema(
   },
   { timestamps: true }
 );
+
 
 export default mongoose.model("User", userSchema);
